@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 560" width="460" height="560" role="img" aria-label="Temporary transparent cut-out placeholder">
+  <!-- Transparent background intentionally left blank so the head rises cleanly above the panel -->
+  <path d="M230 42 C182 42 152 80 152 130 C152 184 182 224 230 224 C278 224 308 184 308 130 C308 80 278 42 230 42 Z"
+        fill="#DCE6F4" stroke="#F2B705" stroke-width="4" stroke-dasharray="10 8"/>
+  <path d="M58 560 C62 396 112 292 178 264 C194 282 212 290 230 290 C248 290 266 282 282 264 C348 292 398 396 402 560 Z"
+        fill="#DCE6F4" stroke="#F2B705" stroke-width="4" stroke-dasharray="10 8"/>
+  <rect x="74" y="346" width="312" height="92" rx="8" fill="#0F2D59" stroke="#F2B705" stroke-width="2"/>
+  <text x="230" y="382" text-anchor="middle" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#F2B705">PERSON CUT-OUT SLOT</text>
+  <text x="230" y="408" text-anchor="middle" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="500" fill="#FFFFFF">Upload PNG with clear background</text>
+  <text x="230" y="426" text-anchor="middle" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#C7D4E8">images/hero-person.png</text>
+</svg>

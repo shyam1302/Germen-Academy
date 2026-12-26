@@ -1,0 +1,14 @@
+Map Sources and Licenses — Pragati German Academy
+
+1. Germany (16 federal states): images/germany-16-states.svg
+   - Source repository: https://github.com/isellsoap/deutschlandGeoJSON
+   - File used: 2_bundeslaender/3_mittel.geo.json
+   - License: The Unlicense (Public Domain) — https://unlicense.org
+
+2. India (official Survey of India boundary, Bihar highlighted, Patna marked): images/india-soi-bihar.svg
+   - Source repository: https://github.com/datameet/maps
+   - Files used:
+     - Country/india-soi.geojson (Source property: "Survey of India State Map, Datameet")
+     - website/docs/data/geojson/states.geojson (matching external bounding box [68.186, 6.756, 97.415, 37.078])
+   - License: MIT License (Copyright (c) 2020 DataMeet India community)
+   - Note: Both files were projected using Web Mercator and simplified with Ramer-Douglas-Peucker for fast web loading.

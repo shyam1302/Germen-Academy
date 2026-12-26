@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 410 396" role="img" aria-label="Pragati German Academy mark">
+  <polyline points="60,370 150,250 250,290 370,80" fill="none" stroke="#102c57" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="60" cy="370" r="30" fill="#102c57"/>
+  <circle cx="150" cy="250" r="30" fill="#102c57"/>
+  <circle cx="250" cy="290" r="30" fill="#102c57"/>
+  <circle cx="370" cy="80" r="48" fill="#f2b705"/>
+</svg>
